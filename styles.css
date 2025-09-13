@@ -1,0 +1,32 @@
+body {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    background-color: beige;
+    color: blue;
+    background-image: "background.jpg";
+}
+
+
+h1 {
+    font-size: 30px;
+    text-align: center;
+    color: #b22222;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+p {
+    font-size: 20px;
+    line-height: 1.6;
+    margin-top: 20px;
+    padding: 30px;
+}
+
+img {
+    width: 500px;
+    height: auto;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    border: 4px solid #4682b4;
+    /* steel blue – strength and calm */
+    margin-top: 20px;
+}
